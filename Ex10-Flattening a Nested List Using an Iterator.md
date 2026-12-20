@@ -1,5 +1,6 @@
 # Ex 2(e) Applications of Queue – FCFS
-## DATE:27/4/2025
+## DATE:18/12/26
+
 ## AIM:
 To write a C function to calculate the turnaround time of each process given their burst time and waiting time in First Come first Serve scheduling algorithm.
 ## Algorithm
