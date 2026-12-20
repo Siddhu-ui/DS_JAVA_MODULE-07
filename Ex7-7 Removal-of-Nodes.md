@@ -1,27 +1,44 @@
-# Ex7 Removal of Nodes with a Specific Value from a Linked List
-## DATE:
+# Ex 2(b) Priority Queue
+## DATE: 18/12/26
 ## AIM:
-To write a java  program that removes all nodes from a linked list whose value matches a given integer (val) and returns the new head of the modified linked list.
+To formulate the C code to display the elements of the priority queue after insertion and deletion operation.
 
 ## Algorithm
-1. 
-2. 
-3. 
-4.  
-5.   
+1. Start
+2. Define a function printArray() that takes an array and its size as parameters.
+3. Loop through the array from index 0 to size-1.
+4. Print each element of the array during the loop.
+5. After printing all elements, print a newline for formatting.
+6. End.
 
 ## Program:
 ```
 /*
-program that removes all nodes from a linked list whose value matches a given integer (val) and returns the new head of the modified linked list.
-Developed by: 
-RegisterNumber:  
+Program to o display the elements of the priority queue after insertion and deletion operation
+Developed by: SIDDHARTH S
+RegisterNumber:  212224040317
 */
+/*
+/*#include <stdio.h> 
+int size = 0; 
+*/ 
+void printArray(int array[], int size) 
+{ 
+int i; 
+for(i=0;i<size;i++) 
+{ 
+printf("%d ",array[i]); 
+} 
+printf("\n"); 
+}
 ```
 
 ## Output:
 
+![image](https://github.com/user-attachments/assets/20fc64fc-3df1-45f9-bc0f-c52565598478)
 
 
 ## Result:
-The java program successfully removes all nodes with the specified value (val) from the linked list and returns the new head.
+Thus, the C program to display the elements of the priority queue after insertion and deletion operation is implemented successfully
+
+
