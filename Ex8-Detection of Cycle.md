@@ -1,29 +1,52 @@
-# Ex8 Detection of Cycle and Finding the Starting Node in a Linked List
-## DATE:
+# Ex 2(c) Deque
+## DATE: 18/12/26
 ## AIM:
-To write a program that detects a cycle in a linked list and returns the node where the cycle begins.
-If there is no cycle, the program should return null without modifying the linked list.
-## Algorithm
-1. 
-2. 
-3. 
-4.  
-5.   
+To write a C function to count the number of elements present in the deque.
 
+## Algorithm
+```
+1. Start 
+2. Define a function count() that takes an array arr as input. 
+3. Initialize a counter c to track the number of non-zero elements. 
+4. Loop through the array from index 0 to MAX-1. 
+5. For each element, check if it's non-zero. 
+6. If the element is non-zero, increment the counter c. 
+7. Return the final count of non-zero elements in the array. 
+8. End   
+```
 ## Program:
 ```
 /*
-program that detects a cycle in a linked list and returns the node where the cycle begins.
-If there is no cycle, the program should return null without modifying the linked list.
-Developed by: 
-RegisterNumber:  
+Program to count the number of elements present in the deque
+Developed by: SIDDHARTH S
+RegisterNumber:  212224040317
 */
+/*#include <stdio.h> 
+#define MAX 10 
+void addFront(int *, int, int *, int *); 
+void addRear(int *, int, int *, int *); 
+int delFront(int *, int *, int *); 
+int delRear(int *, int *, int *); 
+void display(int *); 
+int count(int *); 
+*/ 
+int count(int *arr) { 
+int c = 0, i; 
+for(i=0;i<MAX;i++) 
+{ 
+if(arr[i]!=0) 
+{ 
+c=c+1; 
+} 
+} 
+return c; 
+}
 ```
 
 ## Output:
 
-
+![image](https://github.com/user-attachments/assets/b8162aa0-9cf6-4d3b-a7d7-11f18be7c6ed)
 
 ## Result:
-The program successfully detects whether a cycle exists in the linked list.
-If a cycle is present, it correctly identifies and returns the node where the cycle begins.
+Thus, the C code to count the number of elements present in the deque is implemented successfully.
+
